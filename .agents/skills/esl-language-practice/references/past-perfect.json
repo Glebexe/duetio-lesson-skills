@@ -1,0 +1,79 @@
+{
+  "type": "grammar",
+  "title": "Past Perfect — что было раньше?",
+  "minutes": 13,
+  "prompt": "At 8, a courier took a letter. At 9, the gatekeeper arrived. Start with “When the gatekeeper arrived…” and use take. Why did you choose that form?",
+  "data": {
+    "rule": "Когда хоббиты добрались до моста, дождь уже закончился. Для более раннего события используй Past Perfect — had + третья форма глагола (V3).",
+    "example": "When the hobbits reached the bridge, the rain had already stopped.",
+    "context": "Sam had saw → Sam had seen.\nSaw подходит для Past Simple. После had нужна третья форма — seen.",
+    "patterns": [
+      [
+        "Подлежащее + had + V3",
+        "Sam had packed the bags by sunrise.",
+        "Сэм собрал сумки к рассвету. By значит «к», by the time — «к тому времени, как…». Форма had одинакова для всех лиц."
+      ],
+      [
+        "When + Past Simple, Past Simple",
+        "When the travellers reached the road, they found a lantern.",
+        "Путники нашли фонарь, когда вышли на дорогу. Оба действия идут по порядку в Past Simple."
+      ],
+      [
+        "When + Past Simple, подлежащее + had already + V3",
+        "When the gate opened, the guide had already gone.",
+        "Проводник ушёл до открытия ворот. У глагола go третья форма gone."
+      ],
+      [
+        "Подлежащее + had not (hadn’t) + V3",
+        "By midnight, the rain hadn't stopped.",
+        "К полуночи дождь ещё шёл. Для отрицания поставь not сразу после had."
+      ],
+      [
+        "Had + подлежащее + V3?",
+        "Had the messenger left by sunrise?",
+        "Уточняем, ушёл ли посыльный к рассвету. Поставь Had перед подлежащим."
+      ],
+      [
+        "Past Simple + before + Past Simple",
+        "They checked the map before they crossed the river.",
+        "Слово before уже задаёт порядок. Можно сказать had checked, если важно подчеркнуть, что к переправе карту уже проверили."
+      ],
+      [
+        "had + V3",
+        "Sam had seen the sign by noon.",
+        "К полудню Сэм уже видел знак. После had выбираем seen, третью форму see."
+      ]
+    ],
+    "sections": [
+      [
+        "Сначала дождь закончился",
+        "The rain had already stopped.\nЗдесь had + stopped указывает на более раннее событие. Слово already («уже») стоит между had и глаголом."
+      ],
+      [
+        "Затем хоббиты дошли до моста",
+        "When the hobbits reached the bridge…\nЭто точка отсчёта. Для неё нужен Past Simple. В предложении она названа первой, хотя по времени была второй."
+      ],
+      [
+        "Что изменится без had?",
+        "Сравни два окончания той же фразы.\n…the rain stopped. Дождь прекратился, когда они подошли.\n…the rain had stopped. К их приходу дождь уже прошёл.\nЕсли просто рассказываешь, что случилось дальше, достаточно Past Simple."
+      ],
+      [
+        "Как получить третью форму (V3)",
+        "У правильных глаголов добавь -ed. Если уже есть немая e, добавь только -d.\npack → packed · close → closed\nВ stop после краткого ударного гласного удвой последнюю согласную. Получится stopped."
+      ],
+      [
+        "Как найти V3 у неправильного глагола",
+        "Начальная форма → Past Simple → V3\ngo → went → gone\nsee → saw → seen\ntake → took → taken\nleave → left → left\nfind → found → found\nhear → heard → heard"
+      ]
+    ]
+  },
+  "teacher": {
+    "cue": "Попроси назвать точку отсчёта перед выбором формы.",
+    "check": "Точка отсчёта — приход привратника в девять. Письмо унесли в восемь, поэтому had taken.",
+    "key": [
+      "When the gatekeeper arrived, the courier had already taken the letter.",
+      "When the gatekeeper arrived, the courier had taken the letter."
+    ],
+    "source": "British Council · Past perfect https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/past-perfect"
+  }
+}
